@@ -86,6 +86,13 @@ namespace WepApi_Lab
 
             });
             /*-------------------------------------------------------------------------------------------*/
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy("AllowAll",
+                    p => p.AllowAnyOrigin()
+                          .AllowAnyHeader()
+                          .AllowAnyMethod());
+            });
 
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 
@@ -105,6 +112,7 @@ namespace WepApi_Lab
             app.UseAuthentication();
             app.UseAuthorization();
 
+            app.UseCors("AllowAll");
 
             app.MapControllers();
 
