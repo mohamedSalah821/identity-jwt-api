@@ -1,0 +1,11 @@
+@WepApi-Lab_HostAddress = https://localhost:7136
+@WepApi_Lab_HostAddress = http://localhost:5275
+
+GET {{WepApi_Lab_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{WepApi-Lab_HostAddress}}/api/students
+
+###
