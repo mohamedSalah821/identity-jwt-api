@@ -18,7 +18,7 @@ ASP.NET Core Web API implementing **JWT Authentication** and **Role-Based Author
 
 ## 🧱 Tech Stack
 
-- ASP.NET Core Web API (.NET 7/8)
+- ASP.NET Core Web API (.NET 9)
 - Entity Framework Core
 - ASP.NET Core Identity
 - JWT Bearer Authentication
